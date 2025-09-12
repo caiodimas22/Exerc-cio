@@ -30,6 +30,7 @@
       font-size: 1.1rem;
       margin: 0;
       text-shadow: 0 1px 6px rgba(0,0,0,0.5);
+       <img src="c:\Users\ADS.DESKTOP-AKL3I15\Documents\Foto 3x4.jpeg" alt="Minha foto">
     }
   </style>
 </head>
